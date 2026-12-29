@@ -58,7 +58,7 @@ class GameWindow:
         self._place("hunter_" + game.hunter.facing, game.hunter.position)
 
         if game.won:
-            self._show_banner("YOU WON!", "#f623ef")
+            self._show_banner("YOU WON!", "#15e645")
         elif game.over:                   
             self._show_banner("GAME OVER", "#ff4d4d")
 
