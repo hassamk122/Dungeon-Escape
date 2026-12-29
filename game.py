@@ -5,8 +5,6 @@ from player import Player
 from hunter import Hunter
 
 
-# Keeps the player, Hunter and key, and decides what each move leads to.
-# It never draws anything, so the window classes can display it any way.
 class Game:
     def __init__(self):
         self.dungeon = Dungeon()
